@@ -1,0 +1,18 @@
+table{
+    margin:5rem;
+    border:2px solid black;
+}
+tbody *{
+    padding:2rem;
+    border:2px solid black;
+    
+}
+
+form{
+    margin:2rem 5rem;
+}
+
+button{
+    margin-top:2rem;
+    
+}
